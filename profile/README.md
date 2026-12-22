@@ -10,7 +10,8 @@
 
 **aktujo** takes care of a document's whole life: scan or upload it, read and label it, keep every version, find and share it, and route it through approvals and signatures – every step in an audit log. Documents are end-to-end encrypted and stay where you want them – on your own devices, synced directly between them, or in your organisation's cloud. aktujo runs on one computer as well as on Kubernetes with PostgreSQL and S3, on its own or built into other apps. Free software – everything included, no telemetry.
 
-> aktujo is at its beginning: there is nothing to install yet. Start with the
+> **Status:** early – [version 0.5](https://github.com/aktujo/aktujo/releases) runs on Linux, macOS and Windows;
+> approvals and signatures are planned. The idea and the plan are in the
 > [whitepaper](https://github.com/aktujo/whitepaper).
 
 ### Same rules as falkOSS
