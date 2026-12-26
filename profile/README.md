@@ -8,11 +8,11 @@
 <p align="center"><b>Your documents, kept safe – end to end.</b><br>
 <sub>a <a href="https://falkoss.org">falkOSS</a> project</sub></p>
 
-**aktujo** takes care of a document's whole life: scan or upload it, read and label it, keep every version, find and share it – every step in an audit log. Routing it through approvals and signatures is planned. Documents are end-to-end encrypted and stay where you want them – on your own devices, synced and shared through a relay that cannot read them. aktujo runs on your own computer and can be built into other apps; a server for organisations, with PostgreSQL and S3, is planned. Free software – everything included, no telemetry.
+**aktujo** takes care of a document's whole life: scan or upload it, read and label it, keep every version, find and share it – every step in an audit log. Routing it through approvals and signatures is planned. Documents are end-to-end encrypted and stay where you want them – on your own devices, synced and shared through a relay that cannot read them. aktujo runs on your own computer, as a server for organisations, and can be built into other apps. Free software – everything included, no telemetry.
 
-> **Status:** early – [version 0.6](https://github.com/aktujo/aktujo/releases) runs on Linux, macOS and Windows;
-> a server for organisations, approvals and signatures are planned. The idea and the plan are in the
-> [whitepaper](https://github.com/aktujo/whitepaper).
+> **Status:** early – [version 0.7](https://github.com/aktujo/aktujo/releases) runs on Linux, macOS and Windows, on one
+> computer or as [a server for many people](https://aktujo.dev/server.html); approvals and signatures are planned. The
+> idea and the plan are in the [whitepaper](https://github.com/aktujo/whitepaper).
 
 ### Same rules as falkOSS
 
